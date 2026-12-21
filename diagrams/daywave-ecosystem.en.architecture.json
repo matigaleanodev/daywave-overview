@@ -141,7 +141,7 @@
     {
       "id": "social",
       "type": "backend",
-      "label": "Social distribution",
+      "label": "Social posting",
       "sublabel": "Every 15 minutes",
       "sources": [
         {

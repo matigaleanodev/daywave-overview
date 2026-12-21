@@ -128,8 +128,8 @@
     {
       "id": "playlist",
       "type": "backend",
-      "label": "Sincronización de playlist",
-      "sublabel": "Diaria, solo días terminados",
+      "label": "Playlist anual",
+      "sublabel": "Sincronización diaria de días terminados",
       "sources": [
         {
           "path": "infra/tracks-api-stack.ts",
@@ -141,7 +141,7 @@
     {
       "id": "social",
       "type": "backend",
-      "label": "Distribución social",
+      "label": "Envío a redes",
       "sublabel": "Cada 15 minutos",
       "sources": [
         {
