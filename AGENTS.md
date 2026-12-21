@@ -1,4 +1,4 @@
-# daywave-platform
+# daywave-overview
 
 ## Contexto de trabajo
 

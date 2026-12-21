@@ -1,4 +1,4 @@
-# Daywave Platform
+# Daywave · Visión general
 
 [English](README.md)
 
