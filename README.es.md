@@ -28,7 +28,7 @@ Daywave publica una canción por día, la misma para todos, con una nota editori
 
 El navegador carga la aplicación estática desde Cloudflare y lee las ediciones de la API pública. Lambdas programadas ejecutan la operación editorial, sincronizan la playlist anual y publican en redes sociales. DynamoDB guarda solo datos propios de Daywave: nada que provenga de Spotify se almacena.
 
-[![Arquitectura de Daywave](diagrams/daywave-architecture.es.svg)](docs/architecture.es.md)
+[![Arquitectura de Daywave](diagrams/rendered/daywave-ecosystem.es.svg)](diagrams/rendered/daywave-ecosystem.es.html)
 
 [Flujos y decisiones](docs/architecture.es.md) · [Fuentes del diagrama](diagrams/README.es.md)
 
