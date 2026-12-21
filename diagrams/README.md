@@ -2,8 +2,11 @@
 
 [Español](README.es.md)
 
-[English diagram](daywave-architecture.en.svg) · [Spanish diagram](daywave-architecture.es.svg)
+| Edition | Editable JSON | SVG preview | HTML viewer |
+| --- | --- | --- | --- |
+| English | [JSON](daywave-ecosystem.en.architecture.json) | [SVG](rendered/daywave-ecosystem.en.svg) | [HTML](rendered/daywave-ecosystem.en.html) |
+| Spanish | [JSON](daywave-ecosystem.es.architecture.json) | [SVG](rendered/daywave-ecosystem.es.svg) | [HTML](rendered/daywave-ecosystem.es.html) |
 
-Each SVG is both the source and the rendered diagram: edit its text, boxes and paths directly. Both editions share the same layout and colors from the Daywave palette (linen `#F3E8D5`, navy `#192A42` and amber `#ECA126`), so change them together.
+The diagrams are generated with [Archify](https://github.com/tt-a1i/archify). GitHub displays the HTML as source: download it to open the interactive viewer in a browser. [`manifest.json`](manifest.json) records the files of each edition, their SHA-256 and the `daywave-api` revision that the citations point to.
 
-Check relationships against the [technical sources](../docs/architecture.md#technical-sources) before editing.
+When the architecture changes, edit both JSON files together, regenerate each HTML and SVG from its JSON and update the manifest. Check relationships against the [technical sources](../docs/architecture.md#technical-sources) first. The Archify runtime embedded in the HTML is covered by [LICENSE.txt](LICENSE.txt).

@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Daywave · lectura pública, operación editorial y distribución",
+    "locale": "es",
+    "output": "diagrams/rendered/daywave-ecosystem.es.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/matigaleanodev/daywave-api.git",
+      "revision": "1d342556f4d960a39775b4d492c46b41d77000bb"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "web",
+      "type": "frontend",
+      "label": "Web de Daywave",
+      "sublabel": "Angular en Cloudflare Workers",
+      "sources": [
+        {
+          "path": "README.md",
+          "line": 11,
+          "label": "Web app"
+        }
+      ]
+    },
+    {
+      "id": "operator",
+      "type": "frontend",
+      "label": "Operación editorial",
+      "sublabel": "CLI y colecciones de Bruno",
+      "sources": [
+        {
+          "path": "docs/editorial.md",
+          "line": 81,
+          "label": "Admin API usage"
+        }
+      ],
+      "icon": "terminal"
+    },
+    {
+      "id": "publicApi",
+      "type": "backend",
+      "label": "API pública",
+      "sublabel": "HTTP API + Lambda, solo lectura",
+      "sources": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 102,
+          "label": "Public API Lambda"
+        },
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 134,
+          "label": "Public HTTP API"
+        }
+      ]
+    },
+    {
+      "id": "adminApi",
+      "type": "security",
+      "label": "API administrativa",
+      "sublabel": "HTTP API + Lambda con IAM",
+      "sources": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 160,
+          "label": "Admin Lambda"
+        },
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 244,
+          "label": "Admin HTTP API"
+        },
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 248,
+          "label": "IAM authorizer"
+        }
+      ]
+    },
+    {
+      "id": "scheduler",
+      "type": "cloud",
+      "label": "EventBridge Scheduler",
+      "sublabel": "Trabajos programados",
+      "sources": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 266,
+          "label": "Playlist schedule"
+        },
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 300,
+          "label": "Editorial tick schedule"
+        },
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 318,
+          "label": "Social schedule"
+        }
+      ],
+      "icon": "clock"
+    },
+    {
+      "id": "tick",
+      "type": "backend",
+      "label": "Tick editorial",
+      "sublabel": "Cierre, disponibilidad, banco, curador",
+      "sources": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 184,
+          "label": "Editorial Lambda"
+        },
+        {
+          "path": "src/editorial/tick.ts",
+          "line": 147,
+          "label": "Tick step order"
+        }
+      ]
+    },
+    {
+      "id": "playlist",
+      "type": "backend",
+      "label": "Sincronización de playlist",
+      "sublabel": "Diaria, solo días terminados",
+      "sources": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 114,
+          "label": "Playlist Lambda"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "type": "backend",
+      "label": "Distribución social",
+      "sublabel": "Cada 15 minutos",
+      "sources": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 213,
+          "label": "Social Lambda"
+        }
+      ]
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "DynamoDB",
+      "sublabel": "Catálogo, calendario y ediciones",
+      "sources": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 77,
+          "label": "Tracks table"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "cloud",
+      "label": "Amazon S3",
+      "sublabel": "Imágenes para redes",
+      "sources": [
+        {
+          "path": "infra/foundation-stack.ts",
+          "line": 81,
+          "label": "Social images bucket"
+        }
+      ],
+      "icon": "bucket"
+    },
+    {
+      "id": "sns",
+      "type": "messagebus",
+      "label": "SNS",
+      "sublabel": "Alertas editoriales",
+      "sources": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 179,
+          "label": "Alerts topic"
+        }
+      ],
+      "icon": "bell"
+    },
+    {
+      "id": "spotify",
+      "type": "external",
+      "label": "Spotify Web API",
+      "sublabel": "Resolución a demanda",
+      "sources": [
+        {
+          "path": "src/spotify/client.ts",
+          "line": 3,
+          "label": "Spotify API"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "external",
+      "label": "Fuentes y modelo",
+      "sublabel": "MusicBrainz, ListenBrainz, Wikidata, OpenAI",
+      "sources": [
+        {
+          "path": "src/catalog/sources/musicbrainz.ts",
+          "line": 5,
+          "label": "MusicBrainz"
+        },
+        {
+          "path": "src/curator/openai-model.ts",
+          "line": 9,
+          "label": "OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "type": "external",
+      "label": "Redes de Meta",
+      "sublabel": "Instagram, Facebook y Threads",
+      "sources": [
+        {
+          "path": "src/social/meta/graph.ts",
+          "line": 12,
+          "label": "Graph API"
+        },
+        {
+          "path": "src/social/threads/client.ts",
+          "line": 32,
+          "label": "Threads API"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "read",
+      "from": "web",
+      "to": "publicApi",
+      "label": "Ediciones visibles en tu zona",
+      "citations": [
+        {
+          "path": "README.md",
+          "line": 21,
+          "label": "Client path"
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "id": "query",
+      "from": "publicApi",
+      "to": "db",
+      "label": "Lee ediciones",
+      "citations": [
+        {
+          "path": "README.md",
+          "line": 21,
+          "label": "Client path"
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "id": "play",
+      "from": "publicApi",
+      "to": "spotify",
+      "label": "Resuelve reproducción",
+      "citations": [
+        {
+          "path": "src/spotify/client.ts",
+          "line": 3,
+          "label": "Spotify API"
+        }
+      ]
+    },
+    {
+      "id": "covers",
+      "from": "web",
+      "to": "spotify",
+      "label": "Portadas y enlaces",
+      "citations": [
+        {
+          "path": "README.md",
+          "line": 11,
+          "label": "Web app"
+        }
+      ],
+      "variant": "dashed"
+    },
+    {
+      "id": "sign",
+      "from": "operator",
+      "to": "adminApi",
+      "label": "Pedidos firmados SigV4",
+      "citations": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 248,
+          "label": "IAM authorizer"
+        }
+      ],
+      "variant": "security"
+    },
+    {
+      "id": "write",
+      "from": "adminApi",
+      "to": "db",
+      "label": "Escribe con versión",
+      "citations": [
+        {
+          "path": "README.md",
+          "line": 23,
+          "label": "Admin path"
+        }
+      ]
+    },
+    {
+      "id": "hourly",
+      "from": "scheduler",
+      "to": "tick",
+      "label": "Cada hora",
+      "citations": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 300,
+          "label": "Editorial tick schedule"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "from": "scheduler",
+      "to": "playlist",
+      "label": "Diaria",
+      "citations": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 266,
+          "label": "Playlist schedule"
+        }
+      ]
+    },
+    {
+      "id": "quarter",
+      "from": "scheduler",
+      "to": "social",
+      "label": "Cada 15 min",
+      "citations": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 318,
+          "label": "Social schedule"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "from": "tick",
+      "to": "db",
+      "label": "Calendario y veredictos",
+      "citations": [
+        {
+          "path": "README.md",
+          "line": 24,
+          "label": "Editorial path"
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "id": "discover",
+      "from": "tick",
+      "to": "sources",
+      "label": "Descubre e identifica",
+      "citations": [
+        {
+          "path": "src/curator/openai-model.ts",
+          "line": 9,
+          "label": "OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "avail",
+      "from": "tick",
+      "to": "spotify",
+      "label": "Disponibilidad 72 y 24 h",
+      "citations": [
+        {
+          "path": "docs/editorial.md",
+          "line": 77,
+          "label": "Availability"
+        }
+      ]
+    },
+    {
+      "id": "alerts",
+      "from": "tick",
+      "to": "sns",
+      "label": "Publica alertas",
+      "citations": [
+        {
+          "path": "infra/tracks-api-stack.ts",
+          "line": 179,
+          "label": "Alerts topic"
+        }
+      ]
+    },
+    {
+      "id": "addpl",
+      "from": "playlist",
+      "to": "spotify",
+      "label": "Agrega días terminados",
+      "citations": [
+        {
+          "path": "README.md",
+          "line": 22,
+          "label": "Playlist path"
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "from": "social",
+      "to": "s3",
+      "label": "Arte temporal",
+      "citations": [
+        {
+          "path": "infra/foundation-stack.ts",
+          "line": 81,
+          "label": "Social images bucket"
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "from": "social",
+      "to": "meta",
+      "label": "Publica la edición",
+      "citations": [
+        {
+          "path": "src/social/meta/graph.ts",
+          "line": 12,
+          "label": "Graph API"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Sin persistencia de Spotify",
+      "items": [
+        "Ningún ID, URL ni portada de Spotify se guarda en DynamoDB, archivos o logs.",
+        "La API y el Worker resuelven la canción a demanda con cachés en memoria acotadas."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Visibilidad por zona horaria",
+      "items": [
+        "Una edición se hace pública a las 00:00 de la zona de quien visita.",
+        "Ninguna ruta, historial ni cursor devuelve una fecha posterior."
+      ]
+    }
+  ]
+}

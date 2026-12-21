@@ -2,8 +2,11 @@
 
 [English](README.md)
 
-[Diagrama en español](daywave-architecture.es.svg) · [Diagrama en inglés](daywave-architecture.en.svg)
+| Edición | JSON editable | Vista SVG | Visor HTML |
+| --- | --- | --- | --- |
+| Español | [JSON](daywave-ecosystem.es.architecture.json) | [SVG](rendered/daywave-ecosystem.es.svg) | [HTML](rendered/daywave-ecosystem.es.html) |
+| Inglés | [JSON](daywave-ecosystem.en.architecture.json) | [SVG](rendered/daywave-ecosystem.en.svg) | [HTML](rendered/daywave-ecosystem.en.html) |
 
-Cada SVG es a la vez la fuente y el diagrama renderizado: su texto, cajas y trazos se editan directamente. Ambas ediciones comparten la misma composición y los colores de la paleta de Daywave (lino `#F3E8D5`, marino `#192A42` y ámbar `#ECA126`), así que se cambian juntas.
+Los diagramas se generan con [Archify](https://github.com/tt-a1i/archify). GitHub muestra el HTML como código: hay que descargarlo para abrir el visor interactivo en un navegador. [`manifest.json`](manifest.json) registra los archivos de cada edición, su SHA-256 y la revisión de `daywave-api` a la que apuntan las citas.
 
-Antes de editar, contrastar las relaciones con las [fuentes técnicas](../docs/architecture.es.md#fuentes-técnicas).
+Cuando cambie la arquitectura, editar ambos JSON juntos, regenerar cada HTML y SVG desde su JSON y actualizar el manifest. Antes, contrastar las relaciones con las [fuentes técnicas](../docs/architecture.es.md#fuentes-técnicas). El runtime de Archify incluido en el HTML está cubierto por [LICENSE.txt](LICENSE.txt).

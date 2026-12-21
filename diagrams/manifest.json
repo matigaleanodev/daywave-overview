@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "daywave-ecosystem.es",
+    "title": "Daywave · lectura pública, operación editorial y distribución",
+    "type": "architecture",
+    "locale": "es",
+    "source": "daywave-ecosystem.es.architecture.json",
+    "artifact": "rendered/daywave-ecosystem.es.html",
+    "preview": "rendered/daywave-ecosystem.es.svg",
+    "specificationSha256": "04fb35a210cd91a0e0e3f2cb45de74e51724915c9885039a0cc9a91c7cbb8e40",
+    "artifactSha256": "6404fb29349c2f61421d4167dcc673fcac4850c0b4f9dc1744546dc94bd4390c",
+    "previewSha256": "2ee7b7304279558f11d1fee3a49658afd793238b5d553a34e0ac1bade40283fa",
+    "repository": {
+      "url": "https://github.com/matigaleanodev/daywave-api.git",
+      "revision": "1d342556f4d960a39775b4d492c46b41d77000bb"
+    }
+  },
+  {
+    "slug": "daywave-ecosystem.en",
+    "title": "Daywave · public reading, editorial operation and distribution",
+    "type": "architecture",
+    "locale": "en",
+    "source": "daywave-ecosystem.en.architecture.json",
+    "artifact": "rendered/daywave-ecosystem.en.html",
+    "preview": "rendered/daywave-ecosystem.en.svg",
+    "specificationSha256": "ab6aa4eed56c39d9d707692a7023c7e72de467750bf787a8d14398bb73975847",
+    "artifactSha256": "fae9079ae94050ea7048b94c0aeaf654a7b67c718a0356d67d6090497e74f7bc",
+    "previewSha256": "d4011bae137f43256760ca02d1080b0f74af4bdf70366f2f9dac762ddb6be13c",
+    "repository": {
+      "url": "https://github.com/matigaleanodev/daywave-api.git",
+      "revision": "1d342556f4d960a39775b4d492c46b41d77000bb"
+    }
+  }
+]
