@@ -7,12 +7,12 @@
     "source": "daywave-ecosystem.es.architecture.json",
     "artifact": "rendered/daywave-ecosystem.es.html",
     "preview": "rendered/daywave-ecosystem.es.svg",
-    "specificationSha256": "3566d61d516aa0e587fc2e748e90615843e5fd889b7d2f20a91620e9111411fc",
-    "artifactSha256": "66328d8722f7514312621324b26b7e5c5b6cec290767f4ebc477df9aa1d30301",
-    "previewSha256": "22be32f85669e5b388536ccf6534bf4e9d08a2d38effb8f703b924c2e2d74aef",
+    "specificationSha256": "6da9ca34cebb9e2b8edb346b239331da0aad4ff506adc45674732ff3cb5b90a2",
+    "artifactSha256": "4edde9e943c19dbab16fea675ddceb3d13b87c1a96ccb3d32809b381c70638e6",
+    "previewSha256": "113906035d00de5540c0b6fae062ebda2fdc3050128ff368abe0b9a153e9e3ea",
     "repository": {
       "url": "https://github.com/matigaleanodev/daywave-api.git",
-      "revision": "1d342556f4d960a39775b4d492c46b41d77000bb"
+      "revision": "d02b32c81def96181c70d599eb5eeb5d9a580d03"
     }
   },
   {
@@ -23,12 +23,12 @@
     "source": "daywave-ecosystem.en.architecture.json",
     "artifact": "rendered/daywave-ecosystem.en.html",
     "preview": "rendered/daywave-ecosystem.en.svg",
-    "specificationSha256": "6585b99774bfebe3777d7fdfe2a5556c4d00965a6258dd7aa0836d13bcb2ca93",
-    "artifactSha256": "ec3e6237c5c746cd06b41573af4551e5b7c0fb81e018b20e99940aa41cc59b3b",
-    "previewSha256": "ea9b7fd5ccdad4b4b5ccbaa1732eaeca68ba8aeafeb239eca019ed0b2ef68315",
+    "specificationSha256": "baaf706a3bc84b5d3ae5098bed5b91e4a17e2c5be5f3a7e50a65c741b54c1a38",
+    "artifactSha256": "29eeef3d5f8e8d35ad4771756d2ed8ae7763add5f9f6631e950065bca5a679eb",
+    "previewSha256": "f5c3bffcb26494c2f6fe263d6360652e5659bab9e5f767c888e7baf126440104",
     "repository": {
       "url": "https://github.com/matigaleanodev/daywave-api.git",
-      "revision": "1d342556f4d960a39775b4d492c46b41d77000bb"
+      "revision": "d02b32c81def96181c70d599eb5eeb5d9a580d03"
     }
   }
 ]

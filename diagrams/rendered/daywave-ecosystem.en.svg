@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22compact-tiers-8%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22tiers-5-2%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22tiers-5-2-compact%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22tiers-4-1%22%2C%22score%22%3A252.2%2C%22coverage%22%3A0.21%2C%22crossings%22%3A6%2C%22bends%22%3A20%2C%22length%22%3A5051%2C%22stretch%22%3A1.02%7D%2C%7B%22strategy%22%3A%22tiers-4-1-compact%22%2C%22score%22%3A252.2%2C%22coverage%22%3A0.21%2C%22crossings%22%3A6%2C%22bends%22%3A20%2C%22length%22%3A5051%2C%22stretch%22%3A1.02%7D%2C%7B%22strategy%22%3A%22tiers-5-3%22%2C%22score%22%3A269.98%2C%22coverage%22%3A0.21%2C%22crossings%22%3A7%2C%22bends%22%3A18%2C%22length%22%3A4587%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22tiers-5-3-compact%22%2C%22score%22%3A269.98%2C%22coverage%22%3A0.21%2C%22crossings%22%3A7%2C%22bends%22%3A18%2C%22length%22%3A4587%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22folded-tiers-0%22%2C%22score%22%3A124.12%2C%22coverage%22%3A0.15%2C%22crossings%22%3A0%2C%22bends%22%3A24%2C%22length%22%3A5357%2C%22stretch%22%3A1.04%7D%2C%7B%22strategy%22%3A%22folded-tiers-0-compact%22%2C%22score%22%3A124.12%2C%22coverage%22%3A0.15%2C%22crossings%22%3A0%2C%22bends%22%3A24%2C%22length%22%3A5357%2C%22stretch%22%3A1.04%7D%2C%7B%22strategy%22%3A%22folded-tiers-1%22%2C%22score%22%3A102.71%2C%22coverage%22%3A0.19%2C%22crossings%22%3A0%2C%22bends%22%3A15%2C%22length%22%3A4377%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22folded-tiers-1-compact%22%2C%22score%22%3A102.71%2C%22coverage%22%3A0.19%2C%22crossings%22%3A0%2C%22bends%22%3A15%2C%22length%22%3A4377%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22folded-tiers-2%22%2C%22score%22%3A271.05%2C%22coverage%22%3A0.16%2C%22crossings%22%3A6%2C%22bends%22%3A27%2C%22length%22%3A5754%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22folded-tiers-2-compact%22%2C%22score%22%3A271.05%2C%22coverage%22%3A0.16%2C%22crossings%22%3A6%2C%22bends%22%3A27%2C%22length%22%3A5754%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22folded-tiers-5%22%2C%22score%22%3A101.2%2C%22coverage%22%3A0.18%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A4212%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22folded-tiers-5-compact%22%2C%22score%22%3A101.2%2C%22coverage%22%3A0.18%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A4212%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22folded-tiers-7%22%2C%22score%22%3A139.67%2C%22coverage%22%3A0.21%2C%22crossings%22%3A2%2C%22bends%22%3A11%2C%22length%22%3A2923%2C%22stretch%22%3A1.05%7D%2C%7B%22strategy%22%3A%22folded-tiers-7-compact%22%2C%22score%22%3A139.67%2C%22coverage%22%3A0.21%2C%22crossings%22%3A2%2C%22bends%22%3A11%2C%22length%22%3A2923%2C%22stretch%22%3A1.05%7D%2C%7B%22strategy%22%3A%22compact-tiers-3%22%2C%22score%22%3A98.26%2C%22coverage%22%3A0.2%2C%22crossings%22%3A0%2C%22bends%22%3A9%2C%22length%22%3A3352%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22compact-tiers-3-compact%22%2C%22score%22%3A98.26%2C%22coverage%22%3A0.2%2C%22crossings%22%3A0%2C%22bends%22%3A9%2C%22length%22%3A3352%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22compact-tiers-8%22%2C%22score%22%3A92.95%2C%22coverage%22%3A0.18%2C%22crossings%22%3A0%2C%22bends%22%3A9%2C%22length%22%3A3789%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22compact-tiers-8-compact%22%2C%22score%22%3A92.95%2C%22coverage%22%3A0.18%2C%22crossings%22%3A0%2C%22bends%22%3A9%2C%22length%22%3A3789%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22compact-tiers-11%22%2C%22score%22%3A143.89%2C%22coverage%22%3A0.21%2C%22crossings%22%3A2%2C%22bends%22%3A14%2C%22length%22%3A3329%2C%22stretch%22%3A1.02%7D%2C%7B%22strategy%22%3A%22compact-tiers-11-compact%22%2C%22score%22%3A143.89%2C%22coverage%22%3A0.21%2C%22crossings%22%3A2%2C%22bends%22%3A14%2C%22length%22%3A3329%2C%22stretch%22%3A1.02%7D%5D%7D" viewBox="0 0 1422 735" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="showcase" data-node-ui="" data-reader-fit="intrinsic-height" data-reader-min-text="10" data-reader-primary-text="14" data-degradation-rung="1" xmlns="http://www.w3.org/2000/svg" width="1422" height="735" data-theme="light" data-archify-bake="static">
+<svg data-layout-choice="%7B%22strategy%22%3A%22compact-tiers-8%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22tiers-5-2%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22tiers-4-1%22%2C%22score%22%3A182.48%2C%22coverage%22%3A0.23%2C%22crossings%22%3A3%2C%22bends%22%3A25%2C%22length%22%3A5513%2C%22stretch%22%3A1.04%7D%2C%7B%22strategy%22%3A%22tiers-5-3%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22folded-tiers-0%22%2C%22score%22%3A128.2%2C%22coverage%22%3A0.19%2C%22crossings%22%3A1%2C%22bends%22%3A17%2C%22length%22%3A4716%2C%22stretch%22%3A1.02%7D%2C%7B%22strategy%22%3A%22folded-tiers-1%22%2C%22score%22%3A180.18%2C%22coverage%22%3A0.17%2C%22crossings%22%3A2%2C%22bends%22%3A17%2C%22length%22%3A5806%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22folded-tiers-2%22%2C%22score%22%3A155.1%2C%22coverage%22%3A0.17%2C%22crossings%22%3A2%2C%22bends%22%3A18%2C%22length%22%3A3924%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22folded-tiers-5%22%2C%22score%22%3A122.65%2C%22coverage%22%3A0.19%2C%22crossings%22%3A1%2C%22bends%22%3A12%2C%22length%22%3A4320%2C%22stretch%22%3A1.02%7D%2C%7B%22strategy%22%3A%22folded-tiers-7%22%2C%22score%22%3A147.27%2C%22coverage%22%3A0.19%2C%22crossings%22%3A2%2C%22bends%22%3A8%2C%22length%22%3A3192%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22compact-tiers-3%22%2C%22score%22%3A95.19%2C%22coverage%22%3A0.21%2C%22crossings%22%3A0%2C%22bends%22%3A9%2C%22length%22%3A3569%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22compact-tiers-8%22%2C%22score%22%3A90.84%2C%22coverage%22%3A0.19%2C%22crossings%22%3A0%2C%22bends%22%3A8%2C%22length%22%3A2731%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22compact-tiers-11%22%2C%22score%22%3A107.68%2C%22coverage%22%3A0.19%2C%22crossings%22%3A0%2C%22bends%22%3A17%2C%22length%22%3A4309%2C%22stretch%22%3A1.02%7D%5D%7D" viewBox="0 0 1421 751" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="showcase" data-node-ui="" data-reader-fit="intrinsic-height" data-reader-min-text="10" data-reader-primary-text="14" data-degradation-rung="1" xmlns="http://www.w3.org/2000/svg" width="1421" height="751" data-theme="light" data-archify-bake="static">
         <title id="archify-diagram-title">Daywave · public reading, editorial operation and distribution</title>
         <desc id="archify-diagram-description">An architecture diagram generated by Archify.</desc>
         <style><![CDATA[
@@ -397,7 +397,7 @@ svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationshi
 .c-region { fill: rgba(251, 191, 36, 0.05); stroke: #d97706; stroke-dasharray: 8,4; }
 .c-lane { fill: rgba(248, 250, 252, 0.65); stroke: #cbd5e1; stroke-dasharray: 6,6; }
 svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --text-heading: #454d5d; --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: #5b6474; --mask: #ffffff; --sigil-fill-mix: 11%; --sigil-stroke-mix: 88%; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --frontend-card-fill: #f0f8fa; --backend-card-fill: #f0f9f6; --database-card-fill: #f8f5fe; --cloud-card-fill: #fdf8f3; --security-card-fill: #fef4f6; --messagebus-card-fill: #fef5f0; --external-card-fill: #f6f7f8; --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; }
-]]></style><rect class="archify-bake-background" x="0" y="0" width="1422" height="735" fill="#f4f5f7"/><!-- Definitions -->
+]]></style><rect class="archify-bake-background" x="0" y="0" width="1421" height="751" fill="#f4f5f7"/><!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
             <polygon points="9 3.5, 4.06 0.17, 3.55 0.06, 3.11 0.35, 3.01 0.86, 3.3 1.29, 6.57 3.5, 3.3 5.71, 3.01 6.14, 3.11 6.65, 3.55 6.94, 4.06 6.83" class="m-default" />
@@ -457,297 +457,316 @@ svg[data-node-ui] [data-legend] > text { font-size: 12px; }</style>
 
         <!-- Connection paths (before components for correct z-order) -->
         <g data-graph-role="automatic-crossover" style="--step:0">
-          <path data-graph-role="automatic-crossover-underlay" d="M 156 151 L 156 435" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="web" data-edge-to="publicApi" data-edge-label="Editions visible in your zone" data-edge-key="0" data-edge-id="read" data-composition-points="156,151;156,435" data-composition-crossover="halo" data-composition-independent="true" d="M 156 151 L 156 435" class="a-emphasis" data-animate="edge" style="--step:0" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 238 115 L 622 115" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="domain" data-edge-to="web" data-edge-label="Entry to the web app" data-edge-key="0" data-edge-id="entry" data-composition-points="238,115;622,115" data-composition-crossover="halo" data-composition-independent="true" d="M 238 115 L 622 115" class="a-default" data-animate="edge" style="--step:0" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:1">
-          <path data-graph-role="automatic-crossover-underlay" d="M 228 507 L 228 619 Q 228 631 240 631 L 662 631" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="publicApi" data-edge-to="db" data-edge-label="Reads editions" data-edge-key="1" data-edge-id="query" data-composition-points="228,507;228,631;662,631" data-composition-crossover="halo" data-composition-independent="true" d="M 228 507 L 228 619 Q 228 631 240 631 L 662 631" class="a-emphasis" data-animate="edge" style="--step:1" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 790 115 L 930 115" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="web" data-edge-to="publicApi" data-edge-label="Editions visible in your zone" data-edge-key="1" data-edge-id="read" data-composition-points="790,115;930,115" data-composition-crossover="halo" data-composition-independent="true" d="M 790 115 L 930 115" class="a-emphasis" data-animate="edge" style="--step:1" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:2">
-          <path data-graph-role="automatic-crossover-underlay" d="M 242 471 L 350 471" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="publicApi" data-edge-to="spotify" data-edge-label="Resolves playback" data-edge-key="2" data-edge-id="play" data-composition-points="242,471;350,471" data-composition-crossover="halo" data-composition-independent="true" d="M 242 471 L 350 471" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 1014 151 L 1014 249" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="publicApi" data-edge-to="db" data-edge-label="Reads editions" data-edge-key="2" data-edge-id="query" data-composition-points="1014,151;1014,249" data-composition-crossover="halo" data-composition-independent="true" d="M 1014 151 L 1014 249" class="a-emphasis" data-animate="edge" style="--step:2" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:3">
-          <path data-graph-role="automatic-crossover-underlay" d="M 228 151 L 228 385 Q 228 397 240 397 L 356 397 Q 364 397 364 405 L 364 425" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="web" data-edge-to="spotify" data-edge-label="Covers and links" data-edge-key="3" data-edge-id="covers" data-composition-points="228,151;228,397;364,397;364,425" data-composition-crossover="halo" data-composition-independent="true" d="M 228 151 L 228 385 Q 228 397 240 397 L 356 397 Q 364 397 364 405 L 364 425" class="a-dashed" data-animate="edge" style="--step:3" stroke-width="1.5" marker-start="url(#edge-port-dashed)" marker-end="url(#arrowhead-dashed)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 944 151 L 944 169 Q 944 181 932 181 L 788 181 Q 776 181 776 193 L 776 239" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="publicApi" data-edge-to="spotify" data-edge-label="Resolves playback" data-edge-key="3" data-edge-id="play" data-composition-points="944,151;944,181;776,181;776,239" data-composition-crossover="halo" data-composition-independent="true" d="M 944 151 L 944 169 Q 944 181 932 181 L 788 181 Q 776 181 776 193 L 776 239" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:4">
-          <path data-graph-role="automatic-crossover-underlay" d="M 1296 161 L 1296 435" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="operator" data-edge-to="adminApi" data-edge-label="SigV4 signed requests" data-edge-key="4" data-edge-id="sign" data-composition-points="1296,161;1296,435" data-composition-crossover="halo" data-composition-independent="true" d="M 1296 161 L 1296 435" class="a-security" data-animate="edge" style="--step:4" stroke-width="1.5" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 706 159 L 706 239" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="web" data-edge-to="spotify" data-edge-label="Covers and links" data-edge-key="4" data-edge-id="covers" data-composition-points="706,159;706,239" data-composition-crossover="halo" data-composition-independent="true" d="M 706 159 L 706 239" class="a-dashed" data-animate="edge" style="--step:4" stroke-width="1.5" marker-start="url(#edge-port-dashed)" marker-end="url(#arrowhead-dashed)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:5">
-          <path data-graph-role="automatic-crossover-underlay" d="M 1224 507 L 1224 619 Q 1224 631 1212 631 L 834 631" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="adminApi" data-edge-to="db" data-edge-label="Versioned writes" data-edge-key="5" data-edge-id="write" data-composition-points="1224,507;1224,631;834,631" data-composition-crossover="halo" data-composition-independent="true" d="M 1224 507 L 1224 619 Q 1224 631 1212 631 L 834 631" class="a-default" data-animate="edge" style="--step:5" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 1297 161 L 1297 249" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="operator" data-edge-to="adminApi" data-edge-label="SigV4 signed requests" data-edge-key="5" data-edge-id="sign" data-composition-points="1297,161;1297,249" data-composition-crossover="halo" data-composition-independent="true" d="M 1297 161 L 1297 249" class="a-security" data-animate="edge" style="--step:5" stroke-width="1.5" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:6">
-          <path data-graph-role="automatic-crossover-underlay" d="M 522 115 L 532.4 115 Q 542 115 542 124.6 L 542 355 Q 542 367 554 367 L 693 367 Q 705 367 705 379 L 705 427" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="scheduler" data-edge-to="tick" data-edge-label="Hourly" data-edge-key="6" data-edge-id="hourly" data-composition-points="522,115;542,115;542,367;705,367;705,427" data-composition-crossover="halo" data-composition-independent="true" d="M 522 115 L 532.4 115 Q 542 115 542 124.6 L 542 355 Q 542 367 554 367 L 693 367 Q 705 367 705 379 L 705 427" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 1213 285 L 1098 285" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="adminApi" data-edge-to="db" data-edge-label="Versioned writes" data-edge-key="6" data-edge-id="write" data-composition-points="1213,285;1098,285" data-composition-crossover="halo" data-composition-independent="true" d="M 1213 285 L 1098 285" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:7">
-          <path data-graph-role="automatic-crossover-underlay" d="M 436 153 L 436 257" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="scheduler" data-edge-to="playlist" data-edge-label="Daily" data-edge-key="7" data-edge-id="daily" data-composition-points="436,153;436,257" data-composition-crossover="halo" data-composition-independent="true" d="M 436 153 L 436 257" class="a-default" data-animate="edge" style="--step:7" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 790 453 L 930 453" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="scheduler" data-edge-to="tick" data-edge-label="Hourly" data-edge-key="7" data-edge-id="hourly" data-composition-points="790,453;930,453" data-composition-crossover="halo" data-composition-independent="true" d="M 790 453 L 930 453" class="a-default" data-animate="edge" style="--step:7" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:8">
-          <path data-graph-role="automatic-crossover-underlay" d="M 522 90 L 662 90" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="scheduler" data-edge-to="social" data-edge-label="Every 15 min" data-edge-key="8" data-edge-id="quarter" data-composition-points="522,90;662,90" data-composition-crossover="halo" data-composition-independent="true" d="M 522 90 L 662 90" class="a-default" data-animate="edge" style="--step:8" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 636 415 L 636 363 Q 636 351 624 351 L 482 351 Q 472 351 472 341 L 472 321" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="scheduler" data-edge-to="playlist" data-edge-label="Daily" data-edge-key="8" data-edge-id="daily" data-composition-points="636,415;636,351;472,351;472,321" data-composition-crossover="halo" data-composition-independent="true" d="M 636 415 L 636 363 Q 636 351 624 351 L 482 351 Q 472 351 472 341 L 472 321" class="a-default" data-animate="edge" style="--step:8" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:9">
-          <path data-graph-role="automatic-crossover-underlay" d="M 748 515 L 748 595" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="tick" data-edge-to="db" data-edge-label="Schedule and verdicts" data-edge-key="9" data-edge-id="calendar" data-composition-points="748,515;748,595" data-composition-crossover="halo" data-composition-independent="true" d="M 748 515 L 748 595" class="a-emphasis" data-animate="edge" style="--step:9" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 622 453 L 486 453" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="scheduler" data-edge-to="social" data-edge-label="Every 15 min" data-edge-key="9" data-edge-id="quarter" data-composition-points="622,453;486,453" data-composition-crossover="halo" data-composition-independent="true" d="M 622 453 L 486 453" class="a-default" data-animate="edge" style="--step:9" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:10">
-          <path data-graph-role="automatic-crossover-underlay" d="M 748 427 L 748 347" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="tick" data-edge-to="sources" data-edge-label="Discovers and identifies" data-edge-key="10" data-edge-id="discover" data-composition-points="748,427;748,347" data-composition-crossover="halo" data-composition-independent="true" d="M 748 427 L 748 347" class="a-default" data-animate="edge" style="--step:10" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 1014 409 L 1014 321" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="tick" data-edge-to="db" data-edge-label="Schedule and verdicts" data-edge-key="10" data-edge-id="calendar" data-composition-points="1014,409;1014,321" data-composition-crossover="halo" data-composition-independent="true" d="M 1014 409 L 1014 321" class="a-emphasis" data-animate="edge" style="--step:10" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:11">
-          <path data-graph-role="automatic-crossover-underlay" d="M 662 471 L 522 471" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="tick" data-edge-to="spotify" data-edge-label="Availability at 72 and 24 h" data-edge-key="11" data-edge-id="avail" data-composition-points="662,471;522,471" data-composition-crossover="halo" data-composition-independent="true" d="M 662 471 L 522 471" class="a-default" data-animate="edge" style="--step:11" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 1014 497 L 1014 575" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="tick" data-edge-to="sources" data-edge-label="Discovers and identifies" data-edge-key="11" data-edge-id="discover" data-composition-points="1014,497;1014,575" data-composition-crossover="halo" data-composition-independent="true" d="M 1014 497 L 1014 575" class="a-default" data-animate="edge" style="--step:11" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:12">
-          <path data-graph-role="automatic-crossover-underlay" d="M 834 471 L 956 471" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="tick" data-edge-to="sns" data-edge-label="Publishes alerts" data-edge-key="12" data-edge-id="alerts" data-composition-points="834,471;956,471" data-composition-crossover="halo" data-composition-independent="true" d="M 834 471 L 956 471" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 944 409 L 944 363 Q 944 351 932 351 L 781 351 Q 776 351 776 346 L 776 331" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="tick" data-edge-to="spotify" data-edge-label="Availability at 72 and 24 h" data-edge-key="12" data-edge-id="avail" data-composition-points="944,409;944,351;776,351;776,331" data-composition-crossover="halo" data-composition-independent="true" d="M 944 409 L 944 363 Q 944 351 932 351 L 781 351 Q 776 351 776 346 L 776 331" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:13">
-          <path data-graph-role="automatic-crossover-underlay" d="M 436 329 L 436 425" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="playlist" data-edge-to="spotify" data-edge-label="Adds finished days" data-edge-key="13" data-edge-id="addpl" data-composition-points="436,329;436,425" data-composition-crossover="halo" data-composition-independent="true" d="M 436 329 L 436 425" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 1098 453 L 1213 453" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="tick" data-edge-to="sns" data-edge-label="Publishes alerts" data-edge-key="13" data-edge-id="alerts" data-composition-points="1098,453;1213,453" data-composition-crossover="halo" data-composition-independent="true" d="M 1098 453 L 1213 453" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:14">
-          <path data-graph-role="automatic-crossover-underlay" d="M 820 148 L 820 169 Q 820 181 832 181 L 958 181 Q 970 181 970 193 L 970 260" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="social" data-edge-to="s3" data-edge-label="Temporary artwork" data-edge-key="14" data-edge-id="art" data-composition-points="820,148;820,181;970,181;970,260" data-composition-crossover="halo" data-composition-independent="true" d="M 820 148 L 820 169 Q 820 181 832 181 L 958 181 Q 970 181 970 193 L 970 260" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 486 285 L 622 285" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="playlist" data-edge-to="spotify" data-edge-label="Adds finished days" data-edge-key="14" data-edge-id="addpl" data-composition-points="486,285;622,285" data-composition-crossover="halo" data-composition-independent="true" d="M 486 285 L 622 285" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:15">
-          <path data-graph-role="automatic-crossover-underlay" d="M 834 115 L 956 115" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="social" data-edge-to="meta" data-edge-label="Publishes the edition" data-edge-key="15" data-edge-id="post" data-composition-points="834,115;956,115" data-composition-crossover="halo" data-composition-independent="true" d="M 834 115 L 956 115" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 472 486 L 472 498.48 Q 472 510 483.52 510 L 624 510 Q 636 510 636 522 L 636 596" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="social" data-edge-to="s3" data-edge-label="Temporary artwork" data-edge-key="15" data-edge-id="art" data-composition-points="472,486;472,510;636,510;636,596" data-composition-crossover="halo" data-composition-independent="true" d="M 472 486 L 472 498.48 Q 472 510 483.52 510 L 624 510 Q 636 510 636 522 L 636 596" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:16">
+          <path data-graph-role="automatic-crossover-underlay" d="M 402 486 L 402 585" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="social" data-edge-to="meta" data-edge-label="Publishes the edition" data-edge-key="16" data-edge-id="post" data-composition-points="402,486;402,585" data-composition-crossover="halo" data-composition-independent="true" d="M 402 486 L 402 585" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
 
         <!-- Components -->
+        <g id="node-domain" data-node-id="domain" data-node-label="daywave.club" tabindex="0" role="button" aria-label="Focus daywave.club, Final domain · the previous one redirects (301), Architecture component" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Final domain · the previous one redirects (301)" data-node-context="Architecture component" data-node-card="">
+          <title>daywave.club · Final domain · the previous one redirects (301) · Architecture component</title>
+          <rect x="70" y="71" width="168" height="88" rx="8" class="c-mask"/>
+          <rect x="70" y="71" width="168" height="88" rx="8" class="c-frontend" data-animate="node" style="--step:0" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="globe" class="semantic-sigil s-frontend" transform="translate(82 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.7" ry="6.5"/><path d="M1.5 8h13"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="108" y="99" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">daywave.club</text>
+          <text data-detail="context" x="108" y="131" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="108" dy="-16">Final domain · </tspan><tspan x="108" dy="16">the previous one </tspan><tspan x="108" dy="16">redirects (301)</tspan></text>
+        </g>
+
         <g id="node-web" data-node-id="web" data-node-label="Daywave web" tabindex="0" role="button" aria-label="Focus Daywave web, Angular on Cloudflare Workers, Architecture component" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Angular on Cloudflare Workers" data-node-context="Architecture component" data-node-card="">
           <title>Daywave web · Angular on Cloudflare Workers · Architecture component</title>
-          <rect x="70" y="79" width="172" height="72" rx="8" class="c-mask"/>
-          <rect x="70" y="79" width="172" height="72" rx="8" class="c-frontend" data-animate="node" style="--step:0" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(82 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="622" y="71" width="168" height="88" rx="8" class="c-mask"/>
+          <rect x="622" y="71" width="168" height="88" rx="8" class="c-frontend" data-animate="node" style="--step:1" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(634 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="108" y="107" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">Daywave web</text>
-          <text data-detail="context" x="108" y="131" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="108" dy="-8">Angular on </tspan><tspan x="108" dy="16">Cloudflare Workers</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="660" y="99" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">Daywave web</text>
+          <text data-detail="context" x="660" y="131" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="660" dy="-16">Angular on </tspan><tspan x="660" dy="16">Cloudflare </tspan><tspan x="660" dy="16">Workers</tspan></text>
         </g>
 
         <g id="node-operator" data-node-id="operator" data-node-label="Editorial operation" tabindex="0" role="button" aria-label="Focus Editorial operation, CLI and Bruno collections, Architecture component" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="CLI and Bruno collections" data-node-context="Architecture component" data-node-card="">
           <title>Editorial operation · CLI and Bruno collections · Architecture component</title>
-          <rect x="1210" y="69" width="172" height="92" rx="8" class="c-mask"/>
-          <rect x="1210" y="69" width="172" height="92" rx="8" class="c-frontend" data-animate="node" style="--step:4" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="terminal" class="semantic-sigil s-frontend" transform="translate(1222 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="1213" y="69" width="168" height="92" rx="8" class="c-mask"/>
+          <rect x="1213" y="69" width="168" height="92" rx="8" class="c-frontend" data-animate="node" style="--step:5" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="terminal" class="semantic-sigil s-frontend" transform="translate(1225 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="1.5" y="2.5" width="13" height="11" rx="2"/><path d="m4.4 5.8 2.3 2.3-2.3 2.3m4.4 0h2.8"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="1248" y="107" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128"><tspan x="1248" dy="-10">Editorial </tspan><tspan x="1248" dy="20">operation</tspan></text>
-          <text data-detail="context" x="1248" y="141" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="1248" dy="-8">CLI and Bruno </tspan><tspan x="1248" dy="16">collections</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="1251" y="107" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124"><tspan x="1251" dy="-10">Editorial </tspan><tspan x="1251" dy="20">operation</tspan></text>
+          <text data-detail="context" x="1251" y="141" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="1251" dy="-8">CLI and Bruno </tspan><tspan x="1251" dy="16">collections</tspan></text>
         </g>
 
         <g id="node-publicApi" data-node-id="publicApi" data-node-label="Public API" tabindex="0" role="button" aria-label="Focus Public API, HTTP API + Lambda, read-only, Architecture component" aria-pressed="false" data-node-kind="backend" data-node-sublabel="HTTP API + Lambda, read-only" data-node-context="Architecture component" data-node-card="">
           <title>Public API · HTTP API + Lambda, read-only · Architecture component</title>
-          <rect x="70" y="435" width="172" height="72" rx="8" class="c-mask"/>
-          <rect x="70" y="435" width="172" height="72" rx="8" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(82 463) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="930" y="79" width="168" height="72" rx="8" class="c-mask"/>
+          <rect x="930" y="79" width="168" height="72" rx="8" class="c-backend" data-animate="node" style="--step:2" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(942 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="108" y="463" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">Public API</text>
-          <text data-detail="context" x="108" y="487" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="108" dy="-8">HTTP API + </tspan><tspan x="108" dy="16">Lambda, read-only</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="968" y="107" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">Public API</text>
+          <text data-detail="context" x="968" y="131" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="968" dy="-8">HTTP API + </tspan><tspan x="968" dy="16">Lambda, read-only</tspan></text>
         </g>
 
         <g id="node-adminApi" data-node-id="adminApi" data-node-label="Admin API" tabindex="0" role="button" aria-label="Focus Admin API, HTTP API + Lambda with IAM, Architecture component" aria-pressed="false" data-node-kind="security" data-node-sublabel="HTTP API + Lambda with IAM" data-node-context="Architecture component" data-node-card="">
           <title>Admin API · HTTP API + Lambda with IAM · Architecture component</title>
-          <rect x="1210" y="435" width="172" height="72" rx="8" class="c-mask"/>
-          <rect x="1210" y="435" width="172" height="72" rx="8" class="c-security" data-animate="node" style="--step:5" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(1222 463) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="1213" y="249" width="168" height="72" rx="8" class="c-mask"/>
+          <rect x="1213" y="249" width="168" height="72" rx="8" class="c-security" data-animate="node" style="--step:6" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(1225 277) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="1248" y="463" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">Admin API</text>
-          <text data-detail="context" x="1248" y="487" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="1248" dy="-8">HTTP API + </tspan><tspan x="1248" dy="16">Lambda with IAM</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="1251" y="277" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">Admin API</text>
+          <text data-detail="context" x="1251" y="301" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="1251" dy="-8">HTTP API + </tspan><tspan x="1251" dy="16">Lambda with IAM</tspan></text>
         </g>
 
         <g id="node-scheduler" data-node-id="scheduler" data-node-label="EventBridge Scheduler" tabindex="0" role="button" aria-label="Focus EventBridge Scheduler, Scheduled jobs, Architecture component" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="Scheduled jobs" data-node-context="Architecture component" data-node-card="">
           <title>EventBridge Scheduler · Scheduled jobs · Architecture component</title>
-          <rect x="350" y="77" width="172" height="76" rx="8" class="c-mask"/>
-          <rect x="350" y="77" width="172" height="76" rx="8" class="c-cloud" data-animate="node" style="--step:6" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="clock" class="semantic-sigil s-cloud" transform="translate(362 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="622" y="415" width="168" height="76" rx="8" class="c-mask"/>
+          <rect x="622" y="415" width="168" height="76" rx="8" class="c-cloud" data-animate="node" style="--step:7" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="clock" class="semantic-sigil s-cloud" transform="translate(634 445) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <circle cx="8" cy="8" r="6"/><path d="M8 4v4l3 2"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="388" y="115" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128"><tspan x="388" dy="-10">EventBridge </tspan><tspan x="388" dy="20">Scheduler</tspan></text>
-          <text data-detail="context" x="388" y="141" class="t-muted" font-size="11" text-anchor="start" data-card-width="128">Scheduled jobs</text>
+          <text data-node-label="" data-detail-anchor="" x="660" y="453" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124"><tspan x="660" dy="-10">EventBridge </tspan><tspan x="660" dy="20">Scheduler</tspan></text>
+          <text data-detail="context" x="660" y="479" class="t-muted" font-size="11" text-anchor="start" data-card-width="124">Scheduled jobs</text>
         </g>
 
         <g id="node-tick" data-node-id="tick" data-node-label="Editorial tick" tabindex="0" role="button" aria-label="Focus Editorial tick, Close, availability, bank, curator, Architecture component" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Close, availability, bank, curator" data-node-context="Architecture component" data-node-card="">
           <title>Editorial tick · Close, availability, bank, curator · Architecture component</title>
-          <rect x="662" y="427" width="172" height="88" rx="8" class="c-mask"/>
-          <rect x="662" y="427" width="172" height="88" rx="8" class="c-backend" data-animate="node" style="--step:7" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(674 463) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="930" y="409" width="168" height="88" rx="8" class="c-mask"/>
+          <rect x="930" y="409" width="168" height="88" rx="8" class="c-backend" data-animate="node" style="--step:8" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(942 445) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="700" y="455" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">Editorial tick</text>
-          <text data-detail="context" x="700" y="487" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="700" dy="-16">Close, </tspan><tspan x="700" dy="16">availability, </tspan><tspan x="700" dy="16">bank, curator</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="968" y="437" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">Editorial tick</text>
+          <text data-detail="context" x="968" y="469" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="968" dy="-16">Close, </tspan><tspan x="968" dy="16">availability, </tspan><tspan x="968" dy="16">bank, curator</tspan></text>
         </g>
 
         <g id="node-playlist" data-node-id="playlist" data-node-label="Playlist sync" tabindex="0" role="button" aria-label="Focus Playlist sync, Daily, finished days only, Architecture component" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Daily, finished days only" data-node-context="Architecture component" data-node-card="">
           <title>Playlist sync · Daily, finished days only · Architecture component</title>
-          <rect x="350" y="257" width="172" height="72" rx="8" class="c-mask"/>
-          <rect x="350" y="257" width="172" height="72" rx="8" class="c-backend" data-animate="node" style="--step:8" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(362 285) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="318" y="249" width="168" height="72" rx="8" class="c-mask"/>
+          <rect x="318" y="249" width="168" height="72" rx="8" class="c-backend" data-animate="node" style="--step:9" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(330 277) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="388" y="285" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">Playlist sync</text>
-          <text data-detail="context" x="388" y="309" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="388" dy="-8">Daily, </tspan><tspan x="388" dy="16">finished days only</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="356" y="277" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">Playlist sync</text>
+          <text data-detail="context" x="356" y="301" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="356" dy="-8">Daily, finished </tspan><tspan x="356" dy="16">days only</tspan></text>
         </g>
 
         <g id="node-social" data-node-id="social" data-node-label="Social posting" tabindex="0" role="button" aria-label="Focus Social posting, Every 15 minutes, Architecture component" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Every 15 minutes" data-node-context="Architecture component" data-node-card="">
           <title>Social posting · Every 15 minutes · Architecture component</title>
-          <rect x="662" y="82" width="172" height="66" rx="8" class="c-mask"/>
-          <rect x="662" y="82" width="172" height="66" rx="8" class="c-backend" data-animate="node" style="--step:9" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(674 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="318" y="420" width="168" height="66" rx="8" class="c-mask"/>
+          <rect x="318" y="420" width="168" height="66" rx="8" class="c-backend" data-animate="node" style="--step:10" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(330 445) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="700" y="115" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">Social posting</text>
-          <text data-detail="context" x="700" y="131" class="t-muted" font-size="11" text-anchor="start" data-card-width="128">Every 15 minutes</text>
+          <text data-node-label="" data-detail-anchor="" x="356" y="453" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">Social posting</text>
+          <text data-detail="context" x="356" y="469" class="t-muted" font-size="11" text-anchor="start" data-card-width="124">Every 15 minutes</text>
         </g>
 
         <g id="node-db" data-node-id="db" data-node-label="DynamoDB" tabindex="0" role="button" aria-label="Focus DynamoDB, Catalog, schedule and editions, Architecture component" aria-pressed="false" data-node-kind="database" data-node-sublabel="Catalog, schedule and editions" data-node-context="Architecture component" data-node-card="">
           <title>DynamoDB · Catalog, schedule and editions · Architecture component</title>
-          <rect x="662" y="595" width="172" height="72" rx="8" class="c-mask"/>
-          <rect x="662" y="595" width="172" height="72" rx="8" class="c-database" data-animate="node" style="--step:2" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(674 623) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="930" y="249" width="168" height="72" rx="8" class="c-mask"/>
+          <rect x="930" y="249" width="168" height="72" rx="8" class="c-database" data-animate="node" style="--step:3" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(942 277) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="700" y="623" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">DynamoDB</text>
-          <text data-detail="context" x="700" y="647" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="700" dy="-8">Catalog, schedule </tspan><tspan x="700" dy="16">and editions</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="968" y="277" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">DynamoDB</text>
+          <text data-detail="context" x="968" y="301" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="968" dy="-8">Catalog, schedule</tspan><tspan x="968" dy="16"> and editions</tspan></text>
         </g>
 
         <g id="node-s3" data-node-id="s3" data-node-label="Amazon S3" tabindex="0" role="button" aria-label="Focus Amazon S3, Social images, Architecture component" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="Social images" data-node-context="Architecture component" data-node-card="">
           <title>Amazon S3 · Social images · Architecture component</title>
-          <rect x="956" y="260" width="172" height="66" rx="8" class="c-mask"/>
-          <rect x="956" y="260" width="172" height="66" rx="8" class="c-cloud" data-animate="node" style="--step:12" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="bucket" class="semantic-sigil s-cloud" transform="translate(968 285) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="622" y="596" width="168" height="66" rx="8" class="c-mask"/>
+          <rect x="622" y="596" width="168" height="66" rx="8" class="c-cloud" data-animate="node" style="--step:12" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="bucket" class="semantic-sigil s-cloud" transform="translate(634 621) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M1.5 5h13l-1.7 8a1.5 1.5 0 0 1-1.5 1.2H4.7A1.5 1.5 0 0 1 3.2 13ZM4 5a4 3.5 0 0 1 8 0M6 8.5h4"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="994" y="293" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">Amazon S3</text>
-          <text data-detail="context" x="994" y="309" class="t-muted" font-size="11" text-anchor="start" data-card-width="128">Social images</text>
+          <text data-node-label="" data-detail-anchor="" x="660" y="629" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">Amazon S3</text>
+          <text data-detail="context" x="660" y="645" class="t-muted" font-size="11" text-anchor="start" data-card-width="124">Social images</text>
         </g>
 
         <g id="node-sns" data-node-id="sns" data-node-label="SNS" tabindex="0" role="button" aria-label="Focus SNS, Editorial alerts, Architecture component" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Editorial alerts" data-node-context="Architecture component" data-node-card="">
           <title>SNS · Editorial alerts · Architecture component</title>
-          <rect x="956" y="438" width="172" height="66" rx="8" class="c-mask"/>
-          <rect x="956" y="438" width="172" height="66" rx="8" class="c-messagebus" data-animate="node" style="--step:12" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="bell" class="semantic-sigil s-messagebus" transform="translate(968 463) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="1213" y="420" width="168" height="66" rx="8" class="c-mask"/>
+          <rect x="1213" y="420" width="168" height="66" rx="8" class="c-messagebus" data-animate="node" style="--step:12" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="bell" class="semantic-sigil s-messagebus" transform="translate(1225 445) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 1.5v1M2.2 11.5c1.3-1.4 1.6-2.6 1.6-4.7a4.2 4.2 0 1 1 8.4 0c0 2.1.3 3.3 1.6 4.7ZM6.5 14a2.5 2.5 0 0 0 3 0"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="994" y="471" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">SNS</text>
-          <text data-detail="context" x="994" y="487" class="t-muted" font-size="11" text-anchor="start" data-card-width="128">Editorial alerts</text>
+          <text data-node-label="" data-detail-anchor="" x="1251" y="453" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">SNS</text>
+          <text data-detail="context" x="1251" y="469" class="t-muted" font-size="11" text-anchor="start" data-card-width="124">Editorial alerts</text>
         </g>
 
         <g id="node-spotify" data-node-id="spotify" data-node-label="Spotify Web API" tabindex="0" role="button" aria-label="Focus Spotify Web API, On-demand resolution, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="On-demand resolution" data-node-context="Architecture component" data-node-card="">
           <title>Spotify Web API · On-demand resolution · Architecture component</title>
-          <rect x="350" y="425" width="172" height="92" rx="8" class="c-mask"/>
-          <rect x="350" y="425" width="172" height="92" rx="8" class="c-external" data-animate="node" style="--step:3" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(362 463) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="622" y="239" width="168" height="92" rx="8" class="c-mask"/>
+          <rect x="622" y="239" width="168" height="92" rx="8" class="c-external" data-animate="node" style="--step:4" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(634 277) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="388" y="463" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128"><tspan x="388" dy="-10">Spotify </tspan><tspan x="388" dy="20">Web API</tspan></text>
-          <text data-detail="context" x="388" y="497" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="388" dy="-8">On-demand </tspan><tspan x="388" dy="16">resolution</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="660" y="277" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124"><tspan x="660" dy="-10">Spotify </tspan><tspan x="660" dy="20">Web API</tspan></text>
+          <text data-detail="context" x="660" y="311" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="660" dy="-8">On-demand </tspan><tspan x="660" dy="16">resolution</tspan></text>
         </g>
 
         <g id="node-sources" data-node-id="sources" data-node-label="Sources and model" tabindex="0" role="button" aria-label="Focus Sources and model, MusicBrainz, ListenBrainz, Wikidata, OpenAI, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="MusicBrainz, ListenBrainz, Wikidata, OpenAI" data-node-context="Architecture component" data-node-card="">
           <title>Sources and model · MusicBrainz, ListenBrainz, Wikidata, OpenAI · Architecture component</title>
-          <rect x="662" y="239" width="172" height="108" rx="8" class="c-mask"/>
-          <rect x="662" y="239" width="172" height="108" rx="8" class="c-external" data-animate="node" style="--step:11" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(674 285) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="930" y="575" width="168" height="108" rx="8" class="c-mask"/>
+          <rect x="930" y="575" width="168" height="108" rx="8" class="c-external" data-animate="node" style="--step:12" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(942 621) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="700" y="277" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128"><tspan x="700" dy="-10">Sources </tspan><tspan x="700" dy="20">and model</tspan></text>
-          <text data-detail="context" x="700" y="319" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="700" dy="-16">MusicBrainz, </tspan><tspan x="700" dy="16">ListenBrainz, </tspan><tspan x="700" dy="16">Wikidata, OpenAI</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="968" y="613" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124"><tspan x="968" dy="-10">Sources </tspan><tspan x="968" dy="20">and model</tspan></text>
+          <text data-detail="context" x="968" y="655" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="968" dy="-16">MusicBrainz, </tspan><tspan x="968" dy="16">ListenBrainz, </tspan><tspan x="968" dy="16">Wikidata, OpenAI</tspan></text>
         </g>
 
         <g id="node-meta" data-node-id="meta" data-node-label="Meta networks" tabindex="0" role="button" aria-label="Focus Meta networks, Instagram, Facebook and Threads, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="Instagram, Facebook and Threads" data-node-context="Architecture component" data-node-card="">
           <title>Meta networks · Instagram, Facebook and Threads · Architecture component</title>
-          <rect x="956" y="71" width="172" height="88" rx="8" class="c-mask"/>
-          <rect x="956" y="71" width="172" height="88" rx="8" class="c-external" data-animate="node" style="--step:12" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(968 107) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="318" y="585" width="168" height="88" rx="8" class="c-mask"/>
+          <rect x="318" y="585" width="168" height="88" rx="8" class="c-external" data-animate="node" style="--step:12" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(330 621) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="994" y="99" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="128">Meta networks</text>
-          <text data-detail="context" x="994" y="131" class="t-muted" font-size="11" text-anchor="start" data-card-width="128"><tspan x="994" dy="-16">Instagram, </tspan><tspan x="994" dy="16">Facebook </tspan><tspan x="994" dy="16">and Threads</tspan></text>
+          <text data-node-label="" data-detail-anchor="" x="356" y="613" class="t-primary" font-size="13.5" font-weight="600" text-anchor="start" data-card-width="124">Meta networks</text>
+          <text data-detail="context" x="356" y="645" class="t-muted" font-size="11" text-anchor="start" data-card-width="124"><tspan x="356" dy="-16">Instagram, </tspan><tspan x="356" dy="16">Facebook </tspan><tspan x="356" dy="16">and Threads</tspan></text>
         </g>
 
         <!-- Connection labels -->
-        <g data-detail="context" data-edge-from="web" data-edge-to="publicApi" data-edge-label="Editions visible in your zone" data-edge-key="0" data-edge-id="read">
-          <rect x="21" y="270" width="131" height="38" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
-          <text x="86.5" y="292" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="86.5" dy="-8">Editions visible </tspan><tspan x="86.5" dy="16">in your zone</tspan></text>
+        <g data-detail="context" data-edge-from="domain" data-edge-to="web" data-edge-label="Entry to the web app" data-edge-key="0" data-edge-id="entry">
+          <rect x="350" y="104" width="152" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
+          <text x="426" y="118" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="426" dy="0">Entry to the web app</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="publicApi" data-edge-to="db" data-edge-label="Reads editions" data-edge-key="1" data-edge-id="query">
-          <rect x="172.5" y="558.5" width="111" height="22" rx="11" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="228" y="572.5" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="228" dy="0">Reads editions</tspan></text>
+        <g data-detail="context" data-edge-from="web" data-edge-to="publicApi" data-edge-label="Editions visible in your zone" data-edge-key="1" data-edge-id="read">
+          <rect x="802" y="88" width="108" height="54" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
+          <text x="856" y="118" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="856" dy="-16">Editions </tspan><tspan x="856" dy="16">visible in </tspan><tspan x="856" dy="16">your zone</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="publicApi" data-edge-to="spotify" data-edge-label="Resolves playback" data-edge-key="2" data-edge-id="play">
-          <rect x="254" y="452" width="76" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="292" y="474" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="292" dy="-8">Resolves </tspan><tspan x="292" dy="16">playback</tspan></text>
+        <g data-detail="context" data-edge-from="publicApi" data-edge-to="db" data-edge-label="Reads editions" data-edge-key="2" data-edge-id="query">
+          <rect x="958.5" y="185" width="111" height="22" rx="11" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="1014" y="199" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1014" dy="0">Reads editions</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="web" data-edge-to="spotify" data-edge-label="Covers and links" data-edge-key="3" data-edge-id="covers">
-          <rect x="166" y="263.5" width="124" height="22" rx="11" class="c-mask c-pill c-pill-dashed"/>
-          <text x="228" y="277.5" class="t-edge-dashed" font-size="11" font-weight="500" text-anchor="middle"><tspan x="228" dy="0">Covers and links</tspan></text>
+        <g data-detail="context" data-edge-from="publicApi" data-edge-to="spotify" data-edge-label="Resolves playback" data-edge-key="3" data-edge-id="play">
+          <rect x="794.5" y="170" width="131" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
+          <text x="860" y="184" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="860" dy="0">Resolves playback</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="operator" data-edge-to="adminApi" data-edge-label="SigV4 signed requests" data-edge-key="4" data-edge-id="sign">
-          <rect x="1216.5" y="283" width="159" height="22" rx="11" class="c-mask c-pill c-pill-security"/>
-          <text x="1296" y="297" class="t-edge-security" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1296" dy="0">SigV4 signed requests</tspan></text>
+        <g data-detail="context" data-edge-from="web" data-edge-to="spotify" data-edge-label="Covers and links" data-edge-key="4" data-edge-id="covers">
+          <rect x="644" y="184" width="124" height="22" rx="11" class="c-mask c-pill c-pill-dashed"/>
+          <text x="706" y="198" class="t-edge-dashed" font-size="11" font-weight="500" text-anchor="middle"><tspan x="706" dy="0">Covers and links</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="adminApi" data-edge-to="db" data-edge-label="Versioned writes" data-edge-key="5" data-edge-id="write">
-          <rect x="1162" y="558.5" width="124" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="1224" y="572.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1224" dy="0">Versioned writes</tspan></text>
+        <g data-detail="context" data-edge-from="operator" data-edge-to="adminApi" data-edge-label="SigV4 signed requests" data-edge-key="5" data-edge-id="sign">
+          <rect x="1217.5" y="190" width="159" height="22" rx="11" class="c-mask c-pill c-pill-security"/>
+          <text x="1297" y="204" class="t-edge-security" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1297" dy="0">SigV4 signed requests</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="scheduler" data-edge-to="tick" data-edge-label="Hourly" data-edge-key="6" data-edge-id="hourly">
-          <rect x="595.5" y="356" width="56" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="623.5" y="370" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="623.5" dy="0">Hourly</tspan></text>
+        <g data-detail="context" data-edge-from="adminApi" data-edge-to="db" data-edge-label="Versioned writes" data-edge-key="6" data-edge-id="write">
+          <rect x="1118" y="266" width="83" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
+          <text x="1159.5" y="288" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1159.5" dy="-8">Versioned </tspan><tspan x="1159.5" dy="16">writes</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="scheduler" data-edge-to="playlist" data-edge-label="Daily" data-edge-key="7" data-edge-id="daily">
-          <rect x="411.5" y="190" width="49" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="436" y="204" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="436" dy="0">Daily</tspan></text>
+        <g data-detail="context" data-edge-from="scheduler" data-edge-to="tick" data-edge-label="Hourly" data-edge-key="7" data-edge-id="hourly">
+          <rect x="828" y="442" width="56" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
+          <text x="856" y="456" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="856" dy="0">Hourly</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="scheduler" data-edge-to="social" data-edge-label="Every 15 min" data-edge-key="8" data-edge-id="quarter">
-          <rect x="539.5" y="79" width="97" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="588" y="93" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="588" dy="0">Every 15 min</tspan></text>
+        <g data-detail="context" data-edge-from="scheduler" data-edge-to="playlist" data-edge-label="Daily" data-edge-key="8" data-edge-id="daily">
+          <rect x="611.5" y="371.5" width="49" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
+          <text x="636" y="385.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="636" dy="0">Daily</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="tick" data-edge-to="db" data-edge-label="Schedule and verdicts" data-edge-key="9" data-edge-id="calendar">
-          <rect x="668.5" y="540" width="159" height="22" rx="11" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="748" y="554" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="748" dy="0">Schedule and verdicts</tspan></text>
+        <g data-detail="context" data-edge-from="scheduler" data-edge-to="social" data-edge-label="Every 15 min" data-edge-key="9" data-edge-id="quarter">
+          <rect x="509.5" y="442" width="97" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
+          <text x="558" y="456" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="558" dy="0">Every 15 min</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="tick" data-edge-to="sources" data-edge-label="Discovers and identifies" data-edge-key="10" data-edge-id="discover">
-          <rect x="752" y="372" width="112" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="808" y="394" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="808" dy="-8">Discovers </tspan><tspan x="808" dy="16">and identifies</tspan></text>
+        <g data-detail="context" data-edge-from="tick" data-edge-to="db" data-edge-label="Schedule and verdicts" data-edge-key="10" data-edge-id="calendar">
+          <rect x="1018" y="358" width="159" height="22" rx="11" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="1097.5" y="372" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1097.5" dy="0">Schedule and verdicts</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="tick" data-edge-to="spotify" data-edge-label="Availability at 72 and 24 h" data-edge-key="11" data-edge-id="avail">
-          <rect x="542" y="444" width="108" height="54" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="596" y="474" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="596" dy="-16">Availability </tspan><tspan x="596" dy="16">at 72 </tspan><tspan x="596" dy="16">and 24 h</tspan></text>
+        <g data-detail="context" data-edge-from="tick" data-edge-to="sources" data-edge-label="Discovers and identifies" data-edge-key="11" data-edge-id="discover">
+          <rect x="958" y="513" width="112" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
+          <text x="1014" y="535" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1014" dy="-8">Discovers </tspan><tspan x="1014" dy="16">and identifies</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="tick" data-edge-to="sns" data-edge-label="Publishes alerts" data-edge-key="12" data-edge-id="alerts">
-          <rect x="849.5" y="452" width="83" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="891" y="474" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="891" dy="-8">Publishes </tspan><tspan x="891" dy="16">alerts</tspan></text>
+        <g data-detail="context" data-edge-from="tick" data-edge-to="spotify" data-edge-label="Availability at 72 and 24 h" data-edge-key="12" data-edge-id="avail">
+          <rect x="888" y="360.5" width="112" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
+          <text x="944" y="382.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="944" dy="-8">Availability </tspan><tspan x="944" dy="16">at 72 and 24 h</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="playlist" data-edge-to="spotify" data-edge-label="Adds finished days" data-edge-key="13" data-edge-id="addpl">
-          <rect x="367" y="362" width="138" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="436" y="376" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="436" dy="0">Adds finished days</tspan></text>
+        <g data-detail="context" data-edge-from="tick" data-edge-to="sns" data-edge-label="Publishes alerts" data-edge-key="13" data-edge-id="alerts">
+          <rect x="1110" y="434" width="83" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
+          <text x="1151.5" y="456" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1151.5" dy="-8">Publishes </tspan><tspan x="1151.5" dy="16">alerts</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="social" data-edge-to="s3" data-edge-label="Temporary artwork" data-edge-key="14" data-edge-id="art">
-          <rect x="829.5" y="170" width="131" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="895" y="184" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="895" dy="0">Temporary artwork</tspan></text>
+        <g data-detail="context" data-edge-from="playlist" data-edge-to="spotify" data-edge-label="Adds finished days" data-edge-key="14" data-edge-id="addpl">
+          <rect x="498" y="266" width="104" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
+          <text x="550" y="288" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="550" dy="-8">Adds </tspan><tspan x="550" dy="16">finished days</tspan></text>
         </g>
-        <g data-detail="context" data-edge-from="social" data-edge-to="meta" data-edge-label="Publishes the edition" data-edge-key="15" data-edge-id="post">
-          <rect x="846" y="96" width="90" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="891" y="118" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="891" dy="-8">Publishes </tspan><tspan x="891" dy="16">the edition</tspan></text>
+        <g data-detail="context" data-edge-from="social" data-edge-to="s3" data-edge-label="Temporary artwork" data-edge-key="15" data-edge-id="art">
+          <rect x="570.5" y="537.5" width="131" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
+          <text x="636" y="551.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="636" dy="0">Temporary artwork</tspan></text>
+        </g>
+        <g data-detail="context" data-edge-from="social" data-edge-to="meta" data-edge-label="Publishes the edition" data-edge-key="16" data-edge-id="post">
+          <rect x="322.5" y="520.5" width="159" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
+          <text x="402" y="534.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="402" dy="0">Publishes the edition</tspan></text>
         </g>
 
         <!-- Boundary labels (foreground masks keep routes out of titles) -->
@@ -755,34 +774,34 @@ svg[data-node-ui] [data-legend] > text { font-size: 12px; }</style>
 
         <!-- Legend -->
         <g data-legend="" data-legend-bridge="">
-          <text x="40" y="699" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="frontend" data-legend-kind="frontend" data-legend-label="Frontend" data-legend-x="40" data-legend-baseline="719" data-legend-width="93">
-            <rect x="40" y="710" width="16" height="10" rx="2.5" class="c-frontend" stroke-width="1"/>
-            <text x="62" y="719" class="t-muted" font-size="10" font-weight="500">Frontend</text>
+          <text x="40" y="715" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="frontend" data-legend-kind="frontend" data-legend-label="Frontend" data-legend-x="40" data-legend-baseline="735" data-legend-width="93">
+            <rect x="40" y="726" width="16" height="10" rx="2.5" class="c-frontend" stroke-width="1"/>
+            <text x="62" y="735" class="t-muted" font-size="10" font-weight="500">Frontend</text>
           </g>
-          <g data-legend-semantic-kind="backend" data-legend-kind="backend" data-legend-label="Backend" data-legend-x="155" data-legend-baseline="719" data-legend-width="87">
-            <rect x="155" y="710" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
-            <text x="177" y="719" class="t-muted" font-size="10" font-weight="500">Backend</text>
+          <g data-legend-semantic-kind="backend" data-legend-kind="backend" data-legend-label="Backend" data-legend-x="155" data-legend-baseline="735" data-legend-width="87">
+            <rect x="155" y="726" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
+            <text x="177" y="735" class="t-muted" font-size="10" font-weight="500">Backend</text>
           </g>
-          <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="Database" data-legend-x="264" data-legend-baseline="719" data-legend-width="93">
-            <rect x="264" y="710" width="16" height="10" rx="2.5" class="c-database" stroke-width="1"/>
-            <text x="286" y="719" class="t-muted" font-size="10" font-weight="500">Database</text>
+          <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="Database" data-legend-x="264" data-legend-baseline="735" data-legend-width="93">
+            <rect x="264" y="726" width="16" height="10" rx="2.5" class="c-database" stroke-width="1"/>
+            <text x="286" y="735" class="t-muted" font-size="10" font-weight="500">Database</text>
           </g>
-          <g data-legend-semantic-kind="cloud" data-legend-kind="cloud" data-legend-label="Cloud" data-legend-x="379" data-legend-baseline="719" data-legend-width="74">
-            <rect x="379" y="710" width="16" height="10" rx="2.5" class="c-cloud" stroke-width="1"/>
-            <text x="401" y="719" class="t-muted" font-size="10" font-weight="500">Cloud</text>
+          <g data-legend-semantic-kind="cloud" data-legend-kind="cloud" data-legend-label="Cloud" data-legend-x="379" data-legend-baseline="735" data-legend-width="74">
+            <rect x="379" y="726" width="16" height="10" rx="2.5" class="c-cloud" stroke-width="1"/>
+            <text x="401" y="735" class="t-muted" font-size="10" font-weight="500">Cloud</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-kind="security" data-legend-label="Security" data-legend-x="475" data-legend-baseline="719" data-legend-width="93">
-            <rect x="475" y="710" width="16" height="10" rx="2.5" class="c-security" stroke-width="1"/>
-            <text x="497" y="719" class="t-muted" font-size="10" font-weight="500">Security</text>
+          <g data-legend-semantic-kind="security" data-legend-kind="security" data-legend-label="Security" data-legend-x="475" data-legend-baseline="735" data-legend-width="93">
+            <rect x="475" y="726" width="16" height="10" rx="2.5" class="c-security" stroke-width="1"/>
+            <text x="497" y="735" class="t-muted" font-size="10" font-weight="500">Security</text>
           </g>
-          <g data-legend-semantic-kind="messagebus" data-legend-kind="messagebus" data-legend-label="Message bus" data-legend-x="590" data-legend-baseline="719" data-legend-width="112">
-            <rect x="590" y="710" width="16" height="10" rx="2.5" class="c-messagebus" stroke-width="1"/>
-            <text x="612" y="719" class="t-muted" font-size="10" font-weight="500">Message bus</text>
+          <g data-legend-semantic-kind="messagebus" data-legend-kind="messagebus" data-legend-label="Message bus" data-legend-x="590" data-legend-baseline="735" data-legend-width="112">
+            <rect x="590" y="726" width="16" height="10" rx="2.5" class="c-messagebus" stroke-width="1"/>
+            <text x="612" y="735" class="t-muted" font-size="10" font-weight="500">Message bus</text>
           </g>
-          <g data-legend-semantic-kind="external" data-legend-kind="external" data-legend-label="External" data-legend-x="724" data-legend-baseline="719" data-legend-width="93">
-            <rect x="724" y="710" width="16" height="10" rx="2.5" class="c-external" stroke-width="1"/>
-            <text x="746" y="719" class="t-muted" font-size="10" font-weight="500">External</text>
+          <g data-legend-semantic-kind="external" data-legend-kind="external" data-legend-label="External" data-legend-x="724" data-legend-baseline="735" data-legend-width="93">
+            <rect x="724" y="726" width="16" height="10" rx="2.5" class="c-external" stroke-width="1"/>
+            <text x="746" y="735" class="t-muted" font-size="10" font-weight="500">External</text>
           </g>
         </g>
       <metadata id="archify-software-notices">NOTICE
