@@ -4,7 +4,7 @@
 
 ## Lectura pública
 
-Un Cloudflare Worker sirve la aplicación Angular como assets estáticos en `daywave.matiasgaleano.dev`. El navegador lee las ediciones directamente de la API pública, una HTTP API de API Gateway de solo lectura con siete rutas `GET` explícitas respaldadas por una Lambda. Cada pedido lleva la zona horaria IANA de quien visita: una edición se hace pública a las 00:00 de esa zona y ninguna ruta, página del historial ni cursor devuelve una fecha posterior. Las ediciones extraordinarias se hacen públicas en su propio instante UTC para todos.
+Un Cloudflare Worker sirve la aplicación Angular como assets estáticos en `daywave.club`. El navegador lee las ediciones directamente de la API pública, una HTTP API de API Gateway de solo lectura con siete rutas `GET` explícitas respaldadas por una Lambda. Cada pedido lleva la zona horaria IANA de quien visita: una edición se hace pública a las 00:00 de esa zona y ninguna ruta, página del historial ni cursor devuelve una fecha posterior. Las ediciones extraordinarias se hacen públicas en su propio instante UTC para todos.
 
 El Worker además responde rutas que la aplicación estática no puede resolver: `/covers` redirige a la portada de una edición, `/listen` abre la canción en Spotify y `/player` sirve la Player Card de X con el embed oficial. Cada una consulta primero a la API pública si la edición es visible, así que una edición futura nunca se filtra por ellas.
 

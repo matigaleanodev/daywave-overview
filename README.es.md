@@ -2,11 +2,11 @@
 
 [English](README.md)
 
-[![Daywave: una canción compartida cada día](assets/social-card.png)](https://daywave.matiasgaleano.dev)
+[![Daywave: una canción compartida cada día](assets/social-card.png)](https://daywave.club)
 
 Daywave publica una canción por día, la misma para todos, con una nota editorial breve sobre por qué fue elegida. Cada edición se hace pública a la medianoche de la zona horaria de quien la visita y queda en un archivo cronológico. Un backend serverless prepara la programación, comprueba que cada canción se pueda escuchar y distribuye cada edición.
 
-**[daywave.matiasgaleano.dev](https://daywave.matiasgaleano.dev)**
+**[daywave.club](https://daywave.club)**
 
 ## Qué hace
 

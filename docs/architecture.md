@@ -4,7 +4,7 @@
 
 ## Public reading
 
-A Cloudflare Worker serves the Angular app as static assets on `daywave.matiasgaleano.dev`. The browser reads editions straight from the public API, a read-only API Gateway HTTP API with seven explicit `GET` routes backed by one Lambda. Every request carries the visitor's IANA time zone: an edition becomes public at 00:00 in that zone and no route, history page or cursor ever returns a later date. Special editions become public at their own UTC instant for everyone.
+A Cloudflare Worker serves the Angular app as static assets on `daywave.club`. The browser reads editions straight from the public API, a read-only API Gateway HTTP API with seven explicit `GET` routes backed by one Lambda. Every request carries the visitor's IANA time zone: an edition becomes public at 00:00 in that zone and no route, history page or cursor ever returns a later date. Special editions become public at their own UTC instant for everyone.
 
 The Worker also answers routes that the static app cannot: `/covers` redirects to an edition's cover, `/listen` opens the track on Spotify and `/player` serves the X Player Card with the official embed. Each one first asks the public API whether the edition is visible, so a future edition never leaks through them.
 
