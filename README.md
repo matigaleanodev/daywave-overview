@@ -2,11 +2,11 @@
 
 [Español](README.es.md)
 
-[![Daywave: one shared song every day](assets/social-card.png)](https://daywave.matiasgaleano.dev)
+[![Daywave: one shared song every day](assets/social-card.png)](https://daywave.club)
 
 Daywave publishes one song a day, the same for everyone, with a short editorial note about why it was chosen. Each edition becomes public at midnight in the visitor's own time zone and stays in a chronological archive. A serverless backend prepares the schedule, checks that every song can be played and distributes each edition.
 
-**[daywave.matiasgaleano.dev](https://daywave.matiasgaleano.dev)**
+**[daywave.club](https://daywave.club)**
 
 ## What it does
 

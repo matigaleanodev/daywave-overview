@@ -8,13 +8,27 @@
     "quality_profile": "showcase",
     "repository": {
       "url": "https://github.com/matigaleanodev/daywave-api.git",
-      "revision": "1d342556f4d960a39775b4d492c46b41d77000bb"
+      "revision": "d02b32c81def96181c70d599eb5eeb5d9a580d03"
     }
   },
   "layout": {
     "mode": "auto"
   },
   "components": [
+    {
+      "id": "domain",
+      "type": "frontend",
+      "label": "daywave.club",
+      "sublabel": "Dominio definitivo · el anterior redirige (301)",
+      "sources": [
+        {
+          "path": "deploy/production.json",
+          "line": 2,
+          "label": "CORS: daywave.club"
+        }
+      ],
+      "icon": "globe"
+    },
     {
       "id": "web",
       "type": "frontend",
@@ -243,6 +257,19 @@
     }
   ],
   "connections": [
+    {
+      "id": "entry",
+      "from": "domain",
+      "to": "web",
+      "label": "Entrada a la web",
+      "citations": [
+        {
+          "path": "deploy/production.json",
+          "line": 2,
+          "label": "CORS: daywave.club"
+        }
+      ]
+    },
     {
       "id": "read",
       "from": "web",
